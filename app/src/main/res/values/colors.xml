@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Dark Theme -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Background -->
+    <color name="bg_primary">#FF0A0A0F</color>
+    <color name="bg_secondary">#FF14141F</color>
+    <color name="bg_card">#FF1A1A2E</color>
+
+    <!-- Accent / Neon -->
+    <color name="neon_red">#FFFF1744</color>
+    <color name="neon_red_dark">#FFD50000</color>
+    <color name="neon_orange">#FFFF6D00</color>
+    <color name="neon_yellow">#FFFFEA00</color>
+    <color name="neon_cyan">#FF00E5FF</color>
+    <color name="neon_purple">#FFD500F9</color>
+
+    <!-- Rage Meter Gradient -->
+    <color name="rage_low">#FF00E676</color>
+    <color name="rage_mid">#FFFFAB00</color>
+    <color name="rage_high">#FFFF1744</color>
+    <color name="rage_max">#FFD50000</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="text_muted">#66FFFFFF</color>
+
+    <!-- UI -->
+    <color name="divider">#1AFFFFFF</color>
+    <color name="ripple">#33FF1744</color>
+
+    <!-- Combo Colors -->
+    <color name="combo_normal">#FF00E5FF</color>
+    <color name="combo_hot">#FFFF6D00</color>
+    <color name="combo_fire">#FFFF1744</color>
+    <color name="combo_insane">#FFD500F9</color>
+</resources>

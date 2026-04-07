@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@android:anim/decelerate_interpolator">
+    <translate
+        android:fromXDelta="-5"
+        android:toXDelta="5"
+        android:duration="50"
+        android:repeatCount="5"
+        android:repeatMode="reverse" />
+    <translate
+        android:fromYDelta="-3"
+        android:toYDelta="3"
+        android:duration="40"
+        android:repeatCount="5"
+        android:repeatMode="reverse"
+        android:startOffset="10" />
+</set>

@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <!-- Main Content Container (for screen shake) -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/mainContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Top Bar: Level + XP -->
+        <LinearLayout
+            android:id="@+id/topBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="48dp"
+            android:paddingBottom="16dp"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <!-- Level Badge -->
+            <TextView
+                android:id="@+id/levelText"
+                style="@style/LevelBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="LVL 5" />
+
+            <!-- XP Bar -->
+            <ProgressBar
+                android:id="@+id/xpBar"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="0dp"
+                android:layout_height="8dp"
+                android:layout_weight="1"
+                android:layout_marginHorizontal="16dp"
+                android:max="100"
+                android:progress="45"
+                android:progressDrawable="@drawable/rage_meter_bar" />
+
+            <!-- Settings Button -->
+            <ImageButton
+                android:id="@+id/settingsButton"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@android:drawable/ic_menu_manage"
+                android:contentDescription="@string/settings"
+                app:tint="@color/text_secondary" />
+
+        </LinearLayout>
+
+        <!-- Personality Mode Label -->
+        <TextView
+            android:id="@+id/personalityLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/neon_purple"
+            android:textSize="13sp"
+            android:letterSpacing="0.1"
+            android:layout_marginTop="8dp"
+            app:layout_constraintTop_toBottomOf="@id/topBar"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="🔥 ANGRY MODE" />
+
+        <!-- === CENTER IMPACT ZONE === -->
+
+        <!-- Glow Circle (behind combo) -->
+        <ImageView
+            android:id="@+id/glowCircle"
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:src="@drawable/glow_circle"
+            android:alpha="0.0"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:contentDescription="@null" />
+
+        <!-- Combo Counter -->
+        <TextView
+            android:id="@+id/comboCounter"
+            style="@style/ComboText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Combo Label -->
+        <TextView
+            android:id="@+id/comboLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/combo_label"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/text_muted"
+            android:textSize="16sp"
+            android:letterSpacing="0.3"
+            android:alpha="0.0"
+            app:layout_constraintTop_toBottomOf="@id/comboCounter"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Tap Hint (shown when idle) -->
+        <TextView
+            android:id="@+id/tapHint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/tap_hint"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/text_muted"
+            android:textSize="14sp"
+            android:letterSpacing="0.2"
+            app:layout_constraintBottom_toTopOf="@id/comboCounter"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Reaction Text Overlay -->
+        <TextView
+            android:id="@+id/reactionText"
+            style="@style/ReactionText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="32dp"
+            android:alpha="0.0"
+            app:layout_constraintBottom_toTopOf="@id/rageSection"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginBottom="32dp"
+            tools:text="OW! That hurt! 😤" />
+
+        <!-- === BOTTOM SECTION: Rage Meter === -->
+        <LinearLayout
+            android:id="@+id/rageSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="32dp"
+            android:paddingBottom="48dp"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <!-- Rage Label Row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:id="@+id/rageLabel"
+                    style="@style/RageLabel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/rage_label" />
+
+                <TextView
+                    android:id="@+id/ragePercent"
+                    style="@style/RageLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="42%" />
+
+            </LinearLayout>
+
+            <!-- Rage Meter Bar -->
+            <ProgressBar
+                android:id="@+id/rageMeter"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="14dp"
+                android:max="100"
+                android:progress="0"
+                android:progressDrawable="@drawable/rage_meter_bar" />
+
+            <!-- Achievement Toast Area -->
+            <TextView
+                android:id="@+id/achievementToast"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/neon_yellow"
+                android:textSize="13sp"
+                android:textAlignment="center"
+                android:alpha="0.0"
+                android:layout_marginTop="16dp"
+                tools:text="🏆 Achievement Unlocked: Combo King!" />
+
+            <!-- Share Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/shareButton"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="16dp"
+                android:text="@string/share_title"
+                android:textColor="@color/neon_cyan"
+                android:textSize="12sp"
+                app:strokeColor="@color/neon_cyan"
+                app:strokeWidth="1dp"
+                app:cornerRadius="20dp"
+                app:icon="@android:drawable/ic_menu_share"
+                app:iconTint="@color/neon_cyan"
+                app:iconSize="16dp" />
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Crack Overlay (on top of everything) -->
+    <ImageView
+        android:id="@+id/crackOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/crack_overlay"
+        android:scaleType="centerInside"
+        android:alpha="0.0"
+        android:elevation="10dp"
+        android:contentDescription="@null" />
+
+</FrameLayout>

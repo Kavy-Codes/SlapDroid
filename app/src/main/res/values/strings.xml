@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">SpankYourDroid</string>
+
+    <!-- Main UI -->
+    <string name="combo_label">COMBO</string>
+    <string name="rage_label">RAGE</string>
+    <string name="level_label">LVL</string>
+    <string name="xp_label">XP</string>
+    <string name="tap_hint">SMACK THE SCREEN</string>
+    <string name="settings">Settings</string>
+
+    <!-- Settings -->
+    <string name="sensitivity">Sensitivity</string>
+    <string name="vibration_strength">Vibration Strength</string>
+    <string name="personality_mode">Personality Mode</string>
+    <string name="sound_enabled">Sound Effects</string>
+    <string name="haptics_enabled">Haptic Feedback</string>
+
+    <!-- Personality Modes -->
+    <string name="mode_angry">🔥 Angry</string>
+    <string name="mode_sarcastic">😏 Sarcastic</string>
+    <string name="mode_chaotic">🌀 Chaotic</string>
+    <string name="mode_meme_lord">🐸 Meme Lord</string>
+    <string name="mode_dark_humor">🖤 Dark Humor</string>
+    <string name="mode_anime">⚡ Anime</string>
+
+    <!-- Safety -->
+    <string name="safety_warning_title">Whoa there!</string>
+    <string name="safety_warning_message">You\'re hitting pretty hard. Take it easy — your phone has feelings too! 😤</string>
+    <string name="safety_ok">I\'ll chill</string>
+
+    <!-- Achievements -->
+    <string name="achievement_first_blood">First Blood</string>
+    <string name="achievement_combo_king">Combo King</string>
+    <string name="achievement_rage_machine">Rage Machine</string>
+    <string name="achievement_daily_warrior">Daily Warrior</string>
+    <string name="achievement_centurion">Centurion</string>
+    <string name="achievement_unlocked">Achievement Unlocked!</string>
+
+    <!-- Share -->
+    <string name="share_score">I just hit a %1$dx combo in SpankYourDroid! 🔥 Can you beat that?</string>
+    <string name="share_title">Share your rage</string>
+</resources>

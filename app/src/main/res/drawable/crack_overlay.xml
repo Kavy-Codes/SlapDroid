@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="400dp"
+    android:viewportWidth="400"
+    android:viewportHeight="400">
+
+    <!-- Crack line 1 - main diagonal -->
+    <path
+        android:pathData="M200,180 L195,160 L185,130 L190,100 L180,70 L175,40"
+        android:strokeWidth="3"
+        android:strokeColor="#CCFFFFFF"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round" />
+
+    <!-- Crack line 2 - branch right -->
+    <path
+        android:pathData="M195,160 L210,145 L230,135 L250,120"
+        android:strokeWidth="2"
+        android:strokeColor="#99FFFFFF"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round" />
+
+    <!-- Crack line 3 - branch left -->
+    <path
+        android:pathData="M185,130 L165,115 L150,100 L135,80"
+        android:strokeWidth="2"
+        android:strokeColor="#99FFFFFF"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round" />
+
+    <!-- Crack line 4 - small branch -->
+    <path
+        android:pathData="M190,100 L205,90 L215,75"
+        android:strokeWidth="1.5"
+        android:strokeColor="#66FFFFFF"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round" />
+
+    <!-- Crack line 5 - downward -->
+    <path
+        android:pathData="M200,180 L205,210 L210,240 L200,270 L205,300"
+        android:strokeWidth="2.5"
+        android:strokeColor="#AAFFFFFF"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round" />
+
+    <!-- Crack line 6 - lower branch -->
+    <path
+        android:pathData="M210,240 L235,250 L260,245"
+        android:strokeWidth="1.5"
+        android:strokeColor="#66FFFFFF"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round" />
+
+    <!-- Impact center circle -->
+    <path
+        android:pathData="M200,180 m-8,0 a8,8 0,1 1,16 0 a8,8 0,1 1,-16 0"
+        android:fillColor="#33FFFFFF" />
+
+</vector>

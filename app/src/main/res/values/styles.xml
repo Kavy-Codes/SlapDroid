@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base App Theme -->
+    <style name="Theme.SpankYourDroid" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/neon_red</item>
+        <item name="colorPrimaryDark">@color/neon_red_dark</item>
+        <item name="colorAccent">@color/neon_cyan</item>
+        <item name="android:colorBackground">@color/bg_primary</item>
+        <item name="android:windowBackground">@color/bg_primary</item>
+        <item name="android:statusBarColor">@color/bg_primary</item>
+        <item name="android:navigationBarColor">@color/bg_primary</item>
+        <item name="colorSurface">@color/bg_secondary</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+
+    <!-- Combo Counter Text -->
+    <style name="ComboText">
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:textColor">@color/neon_cyan</item>
+        <item name="android:textSize">72sp</item>
+        <item name="android:shadowColor">@color/neon_cyan</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">0</item>
+        <item name="android:shadowRadius">20</item>
+    </style>
+
+    <!-- Reaction Text Overlay -->
+    <style name="ReactionText">
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textAlignment">center</item>
+    </style>
+
+    <!-- Rage Meter Label -->
+    <style name="RageLabel">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/neon_red</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.15</item>
+    </style>
+
+    <!-- Level Badge -->
+    <style name="LevelBadge">
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:textColor">@color/neon_purple</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <!-- Settings Title -->
+    <style name="SettingsTitle">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Bottom Sheet Theme -->
+    <style name="BottomSheetStyle" parent="Widget.Material3.BottomSheet">
+        <item name="backgroundTint">@color/bg_card</item>
+        <item name="shapeAppearance">@style/SheetShape</item>
+    </style>
+
+    <style name="SheetShape" parent="ShapeAppearance.Material3.Corner.Large">
+        <item name="cornerSizeTopLeft">24dp</item>
+        <item name="cornerSizeTopRight">24dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+</resources>
